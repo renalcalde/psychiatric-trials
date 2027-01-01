@@ -32,7 +32,7 @@ While single-site trials had a higher recruitment termination rate than multi-si
 - From 4,137 trials, **449 trials were terminated (10.9%)** while the remaining 3,688 were completed (89.1%)
 
 <p align="center">
-<img src="img/share.png" alt="Trial Share by Status">
+<img src="img/share.png" alt="Trial Share by Status" width="600">
 </p>
 
 ### Common termination reasons:
@@ -46,7 +46,7 @@ While single-site trials had a higher recruitment termination rate than multi-si
 - Recruitment was cited about twice as often as funding (31.8% vs 16.0%)
 
 <p align="center">
-<img src="img/termination.png" alt="Reasons for Trial Termination">
+<img src="img/termination.png" alt="Reasons for Trial Termination" width="800">
 </p>
 
 ### Recruitment-related termination rate:
@@ -58,7 +58,7 @@ While single-site trials had a higher recruitment termination rate than multi-si
   - This 1.6 percentage point difference is significant with a p-value(0.009) < 0.05 and a 95% confidence interval in [0.5, 2.7]
 
 <p align="center">
-<img src="img/single-vs-multi.png" alt="Recruitment-related Termination Rate: Single-site vs Multi-site">
+<img src="img/single-vs-multi.png" alt="Recruitment-related Termination Rate: Single-site vs Multi-site" width="600">
 </p>
 
 #### Across disorder categories, funder types, and US vs non-US trials

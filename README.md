@@ -20,9 +20,9 @@ Link to the data source can be found here: [ClinicalTrials.gov](https://clinical
 The Jupyter notebook that uses Python to inspect, clean, and analyze data can be found [here](wpts-psychiatric-trials.ipynb).
 
 ## Data Overview & Tools
-The data comes from a combination of two sources. The trial records were downloaded from [ClinicalTrials.gov](https://clinicaltrials.gov/) on 12/29/2026. The `why_stopped` column came from [AACT](https://aact.ctti-clinicaltrials.org/) on 12/28/2026 which was then joined on NCT ID.
+The data comes from a combination of two sources. The trial records were downloaded from [ClinicalTrials.gov](https://clinicaltrials.gov/) on 12/29/2026. The `why_stopped` column came from [AACT](https://aact.ctti-clinicaltrials.org/) on 12/28/2026 which was then joined on NCT ID. AI assistance was used to filter trials to psychiatric-focused studies and to sort stop reasons into categories.
 
-**Tools**: Python (pandas, NumPy, Matplotlib, scripy)
+**Tools**: Python (pandas, NumPy, Matplotlib, scripy), Claude
 
 ## Executive Summary
 While single-site trials had a higher recruitment termination rate than multi-site trials, the difference is not consistent across all three groups (disorder category, funder type, and regions). Therefore, **site count is associated with recruitment-related termination** but can't be seen as the cause. Other factors, such as disorder category, funder type, region or trial phase, may also contribute.
@@ -91,7 +91,7 @@ While single-site trials had a higher recruitment termination rate than multi-si
 
 - Many subgroups had few recruitment terminations, so their comparisons may be unreliable
 
-- Stop reasons are brief, self-reported text, and sorting them required judgment
+- AI-assisted trial filtering and stop-reason categorization may have misclassified some trials, and they were not fully verified manually
 
 - Trials were selected by keyword screening, and the results may not apply to trials involving medical illnesses
 

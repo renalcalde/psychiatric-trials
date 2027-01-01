@@ -1,0 +1,17 @@
+﻿Category,Definition,Counts,Does not count,Example
+Recruitment,The study could not enroll enough participants.,"slow or low enrollment/accrual, enrollment goal not met, difficulty finding eligible participants.",,Slow enrollment
+Retention,Enrolled participants did not stay in the study.,"dropouts, withdrawals, lack of participant retention.",Losing staff does not count.,Terminated early due to lack of participant retention
+COVID,The pandemic is given as a reason.,"COVID restrictions, holds, safety precautions, or pandemic-related recruitment or data problems.",,Study terminated due to COVID-19 restrictions
+Funding,"Money or resources ran out, were withdrawn, or were never obtained.","grant or funding period ended, budget issues, no resources.",,The grant funding ran out
+Investigator,A change involving the principal or another named investigator ended the study.,"investigator left, moved, retired, ended their award, or had a personal deadline such as graduating.",an investigator deciding the design no longer makes sense (Design).,PI left the institution
+Staffing,"Not enough study staff or personnel, or the team changed.","staff loss or turnover, lack of staff, unable to keep a needed provider.",,Insufficient personnel to complete the study
+Sponsor,A sponsor or company decision with a business reason or no specific reason.,"company or business decision, portfolio or strategic decision, sponsor halted study, product not being commercialized.",,Business decision to stop the program
+Design,The study plan no longer works or is no longer needed as designed.,"design change, not feasible, poor comparison group, competing study, change in clinical practice or guidelines, site or related study changes, participants moved to another study.","""recruitment not feasible"" (Recruitment).",The study is no longer a RCT
+Regulatory,"An oversight, legal, or administrative issue.","IRB concerns, FDA clinical hold, conflict of interest, change in who holds the study or IDE, administrative reasons, medication order discrepancies.",,IRB Concerns
+Efficacy,"Results showed the study was not worth continuing, or an interim analysis led to stopping.","futility, no improvement, lack of target engagement, interim analysis decisions.",,No finding at halfway point of the study
+Technical,"Equipment, data, or technical problems.","equipment failure, invalid or implausible data, technical difficulty.",,Neuronavigation system equipment failure caused unreliable data
+Safety,Risk or harm to participants from the study itself.,"side effects, adverse events, benefit/risk concerns, product not tolerated.","pandemic safety precautions (COVID). ""Not safety related"" statements.",Severe side effects
+Completed,The study stopped because its goals were already met.,"enough data collected, primary endpoint met, target reached, further phase not needed.",stopping decisions from an interim analysis (Efficacy).,Because there are enough data to present the conclusions
+Others,"A reason is given, but it fits no other category.",war or conflict.,text that does not say why the study stopped (Unclear).,Due to the war that is taking place in Israel
+Unclear,"There is text, but it does not say why the study stopped.",,,Research Cancelled
+Not reported,The WhyStopped field is blank.,,,

@@ -1,0 +1,450 @@
+﻿NCTId,WhyStopped,StopCategory
+NCT01721330,Competing studies,Design
+NCT03481959,insufficient recrutement in the study,Recruitment
+NCT03325894,The study was stopped due to efficacy reasons.,Efficacy
+NCT02691182,The program was shut down due to a lack of efficacy.,Efficacy
+NCT02477748,FDA Clinical hold,Regulatory
+NCT02661828,Inadequate recruitment,Recruitment
+NCT05222321,Study closed by the IRB when PI did not submit for annual review.,Regulatory
+NCT04507204,(due to administrative reasons not related to efficacy or safety.),Regulatory
+NCT03620344,Difficulty getting parents to complete follow-up assessments,Retention
+NCT03597503,"Business decision, not related to safety",Sponsor
+NCT02610244,Original sponsor withdrew funding.,Funding
+NCT02502799,,Not reported
+NCT02259517,Recruitment/enrollment ended early due to the COVID-19 pandemic,Recruitment|COVID
+NCT02170298,Lack of enrollment,Recruitment
+NCT02163915,To allow evaluation of emerging non-clinical data (see detailed description below),Unclear
+NCT01127646,Due to lack of availability of study participants to accommodate the study design,Recruitment
+NCT03279731,The study was not meeting recruitment goals.,Recruitment
+NCT04697693,Unable to recruit participants in a timely fashion due to COVID pandemic,Recruitment|COVID
+NCT03242772,The study stopped recruitment of new participants due to COVID. A substudy was developed with adaptations to the main design.,COVID
+NCT02940613,"Due to COVID-19 pandemic, patients stopped attending treatment in person. Patients have not returned to in-person treatment, and there is no plan for this to occur. The study could not be conducted virtually in secure manner.",COVID
+NCT02528331,PI has left Duke,Investigator
+NCT02160431,Inadequate funding,Funding
+NCT01987960,The study was terminated due to challenges with patient eligibility; the decision to terminate was not based on any safety concerns,Recruitment
+NCT03209882,IRB approval terminated,Regulatory
+NCT02077972,Investigator transferred to the University of Wisconsin - Madison,Investigator
+NCT04278755,Halted prematurely due to COVID-19-related enrollment challenges.,COVID|Recruitment
+NCT03395314,assessment of project in wake of covid-19 related interruptions,COVID
+NCT01212588,Funding ended,Funding
+NCT01103180,Funding withdrawn due to inability to accrue,Funding|Recruitment
+NCT01979263,Insufficient recruitment/data collection,Recruitment
+NCT03669640,This study was discontinued due to an interim analysis which indicated that ralmitaront was unlikely to meet its primary endpoint.,Efficacy
+NCT05528224,Main trial terminated after pilot trial: full randomization proved infeasible for nonlocal participants; baseline symptom-based allocation added confounding variable; comparison with CBGT alone was deemed sufficient to assess SC-ICBT effectiveness,Design
+NCT03574974,Funding ended prematurely,Funding
+NCT03482466,Covid-19,COVID
+NCT03116165,Organisational changes in hospital which changed recruitment rates,Design|Recruitment
+NCT04708834,Sponsor Decision,Sponsor
+NCT02934932,Terminated due to slow enrollment.,Recruitment
+NCT02520726,Insufficient enrollment,Recruitment
+NCT02479906,The results did not demonstrate sufficient clinical benefit induced specifically by the active treatment to justify continuation of the trial.,Efficacy
+NCT02216097,The study stopped based on Pfizer portfolio prioritization and not due to safety and/or efficacy concern or change in benefit:risk assessment of PF-04457845.,Sponsor
+NCT01917318,"Enrollment challenges - Single participant discontinued after placebo, no relevant outcome measure data was recorded.",Recruitment|Retention
+NCT01626131,"The funding agency, DoD, determined that the study could not meet its enrollment numbers by the end of the grant.",Recruitment
+NCT01555554,Unable to meet enrollment goals,Recruitment
+NCT02909660,Recruitment difficulties / lack of participants,Recruitment
+NCT02904356,PI left institution,Investigator
+NCT02818088,The app platform was cancelled and key personnel withdrew from the project,Technical|Staffing
+NCT00928941,"The PI has left the project and the VA, as of 3/2011",Investigator
+NCT02334644,drug expired,Technical
+NCT02234011,Terminated due to difficulty in recruiting participants.,Recruitment
+NCT02206776,poor tolerability and low enrollment rate,Safety|Recruitment
+NCT04183205,difficulty meeting recruitment goals,Recruitment
+NCT01371110,no funding,Funding
+NCT01275248,lack of efficacy,Efficacy
+NCT03489122,"Enrollment was far from meeting target expectations, and the PO did not believe the study could achieve numbers before the end of the award",Recruitment
+NCT03852628,Futility analysis,Efficacy
+NCT02702167,COVID-19 pandemic restrictions.,COVID
+NCT02535780,Study procedures and time not feasible due to patient schedule,Design
+NCT03730870,This study's genetic testing laboratory has suspended operations pending discussions with the FDA concerning clinical interpretation of pharmacogenomics tests.,Regulatory
+NCT01408641,Principal Investigator was deployed overseas,Investigator
+NCT05030350,Study stopped by the sponsor for business reasons and not due to any safety concerns with PH94B,Sponsor
+NCT05011396,Study stopped by the sponsor for business reasons and not due to any safety concerns with PH94B,Sponsor
+NCT03683823,Due to COVID-19 the study was intitially paused and eventually ended.,COVID
+NCT05306977,pilot project. grant not funded,Funding
+NCT04901481,Unable to fully enroll study.,Recruitment
+NCT03537547,Per sponsor and PI institution discussions,Sponsor
+NCT04274114,Inhability to recruit further participants due to SARS-CoV-2 pandemics.,Recruitment|COVID
+NCT05273983,Principal Investigator medical leave,Investigator
+NCT05193318,Primary Investigator leaving institution,Investigator
+NCT03463018,Recruitment error; Inclusion criteria not met,Recruitment
+NCT03420456,Sponsor withdrew funding for reasons unrelated to safety or efficacy,Funding
+NCT04317495,New data has caused the principal investigator to decide that the study no longer makes sense to conduct as it is designed. This is not a suspension of IRB approval.,Design
+NCT04007367,Internal company decision,Sponsor
+NCT03998748,Pandemic,COVID
+NCT03977675,PI left the institution,Investigator
+NCT03889756,No more funding available to continue since we could not recruit throughout the pandemic.,Funding|Recruitment|COVID
+NCT03731728,COVID-19,COVID
+NCT02310568,"Study recruitment was terminated on 24 June 2015, due to a Pfizer business decision. This study was not terminated for reasons of safety or efficacy",Sponsor
+NCT03523767,Early termination related to COVID pandemic,COVID
+NCT03487198,"In consideration of the progress now and the expected enrollment in the next few years,the NDA will not be acquired before the patent went out.",Sponsor
+NCT03228953,Investigator retired.,Investigator
+NCT03222752,Participant recruitment insufficient to complete study,Recruitment
+NCT03093025,Sponsor decision,Sponsor
+NCT03079297,Covid-19,COVID
+NCT01815099,The remaining eligible participants declined to participate.,Recruitment
+NCT02940769,Funding no longer available,Funding
+NCT02922725,COVID-19 pandemic,COVID
+NCT02802293,Study temporarily suspended due to COVID-19 pandemic then closed due to low enrollment numbers,COVID|Recruitment
+NCT02709161,The grant funding ran out,Funding
+NCT02660528,Study staff change.,Staffing
+NCT02415166,,Not reported
+NCT02029963,Unsuccessful in obtaining recruitment,Recruitment
+NCT02021149,Investigator transferred to the University of Wisconsin - Madison,Investigator
+NCT01957410,Clinical Team decision to terminate the study after the results from Cohort 1 did not support conducting Cohort 2.,Efficacy
+NCT01944969,The study was terminated because the lead-in study (14571A) in elderly was terminated; see Detailed Description.,Design
+NCT01837797,The study was terminated because of recruitment challenges,Recruitment
+NCT01804296,"Study \& IDE was converted to Industry held, as opposed to initial investigator held.",Regulatory
+NCT01804270,"Study \& IDE was converted to Industry held, as opposed to initial investigator held.",Regulatory
+NCT01787240,Recruitment difficulties,Recruitment
+NCT01741142,Decision based on strategic determination; not safety.,Sponsor
+NCT01740726,Lack of success with recruitment,Recruitment
+NCT01703039,"PI departure, slow recruitment",Investigator|Recruitment
+NCT01650740,Poor recruitment results.,Recruitment
+NCT01478113,PI left the institution and was no funding to continue study.,Investigator|Funding
+NCT01436175,SPD489 failed to demonstrate a benefit as adjunctive treatment to antidepressants. Termination was not related to any new safety findings.,Efficacy
+NCT01426516,Invalid data collection,Technical
+NCT01288079,,Not reported
+NCT01260649,lack of funding to cover staff salary (clinician and research coordinator),Funding
+NCT04855747,Study REL-1017-302 was terminated early by the Sponsor following the prespecified interim analysis for sample size re-estimation at approximately 75% enrollment of the planned sample size (N=280). Safety data were collected.,Efficacy
+NCT01226238,,Not reported
+NCT01162382,Grant support ended following which the key personnel (PI) left the institution.,Funding|Investigator
+NCT01156415,,Not reported
+NCT01145755,,Not reported
+NCT01098240,See termination reason in detailed description.,Unclear
+NCT04986072,Difficulty with recruiting subjects for the study,Recruitment
+NCT02610049,Investigator has retired.,Investigator
+NCT02943096,Study stopped due to funding limitations,Funding
+NCT03643159,Difficulty in participant recruitment,Recruitment
+NCT03999736,"Covid paused recruitment after the first participant was recruited. Subsequently, key study staff moved institution meaning it was no longer possible to run the trial.",COVID|Staffing
+NCT05051449,Study funds were exhausted,Funding
+NCT02572973,Rate of recruitment deemed insufficient by study sponsor,Recruitment
+NCT02476708,Recruitment was not achieved as expected,Recruitment
+NCT02462473,Due to poor enrollment sponsor terminated early after enrolling 9 in Cohort 1 and no enrollment in Cohorts 2 and 3.,Recruitment
+NCT02189213,Insufficient funding,Funding
+NCT02234752,Funding no longer available and PI no longer working at the institution,Funding|Investigator
+NCT01929889,Low recruitment,Recruitment
+NCT01420575,Low enrollment rate.,Recruitment
+NCT03761030,The project end date was reached prior to the full sample enrollment,Funding|Recruitment
+NCT04933916,Business decision,Sponsor
+NCT03135990,The study was terminated due to the start of the COVID-19 pandemic.,COVID
+NCT01800500,Difficulty accruing,Recruitment
+NCT01111565,"The study was terminated early due to Sponsor decision, closure of this combination therapy program is unrelated to any safety issues, no signals of concern.",Sponsor
+NCT01111552,"The study was terminated early due to Sponsor decision, closure of this combination therapy program is unrelated to any safety issues, no signals of concern.",Sponsor
+NCT01111539,"The study was terminated early due to Sponsor decision, closure of this combination therapy program is unrelated to any safety issues, no signals of concern.",Sponsor
+NCT03610048,Sponsor Decision,Sponsor
+NCT03327974,"Problem on the app, questioned the feasability of the study",Technical|Design
+NCT02219243,,Not reported
+NCT01542372,Inadequate flow of patients,Recruitment
+NCT03310593,It was interrupted due to the coronavirus pandemic outbreak.,COVID
+NCT03970109,The study was terminated early following enrollment of n=43 due to clinically significant increases in liver enzymes in 3 women following at least 3 weeks of dosing with both doses of ANS-6637.,Safety
+NCT05086835,Study ended prematurely due to PI departing institution for another position.,Investigator
+NCT05066321,Study suspended due to lack of subsequent funding to support the work.,Funding
+NCT04981678,This study was halted prior to accumulating the full number of participants due to difficulty in recruiting study subjects.,Recruitment
+NCT04824521,The protocol is determined to no longer be able to meet study objectives due to failure to enroll participants within the requisite time period.,Recruitment
+NCT03314454,This was an internally-funded pilot and priority had to be given to grant-funded projects.,Funding
+NCT03018704,In ability to recruit,Recruitment
+NCT03257592,Lack of funding,Funding
+NCT04316559,Drug availability,Technical
+NCT02596763,DEFAULT OF INCLUSION,Recruitment
+NCT02765880,not enough patients avalaible,Recruitment
+NCT02368431,Funding ended prematurely,Funding
+NCT05419986,stop due to lack of funds,Funding
+NCT02094612,,Not reported
+NCT01211756,Break in funding,Funding
+NCT04386811,"Following Yale University resuming in-person research activities, the investigators no longer had dedicated funding for the study and were unable to secure additional funding to meet the research goals.",Funding
+NCT03291431,Recruitment difficulties due to Covid-19 pandemic,Recruitment|COVID
+NCT02156089,,Not reported
+NCT04821271,due to low recruitment,Recruitment
+NCT02271880,This study was stopped prematurely due to low enrollment.,Recruitment
+NCT04396834,Medication removed from the U.S. market by the The Food and Drug Administration,Regulatory
+NCT01777048,Low recruitment numbers,Recruitment
+NCT01733680,Study stopped due to lack of recruitment,Recruitment
+NCT05645042,The sponsor made a decision to terminate the study.,Sponsor
+NCT01566370,recruitment infeasible,Recruitment
+NCT01340690,The sample size of the planned interims analysis was achieved,Efficacy
+NCT05181995,company decision,Sponsor
+NCT05120674,Study interrupted due to COVID-19 and then investigator changed institutions,COVID|Investigator
+NCT04784143,"The study was terminated early by the sponsor due to administrative, non-safety related reasons.",Regulatory
+NCT04378426,Use of VA hospital research space is indefinitely delayed due to prioritization of clinical cases delayed by COVID,COVID
+NCT05323019,Funding,Funding
+NCT03841773,Interim Analysis results,Efficacy
+NCT03534583,Terminated due to Covid-19 pandemic related restrictions,COVID
+NCT01680107,,Not reported
+NCT01671033,The drop-out rate was too high.,Retention
+NCT03110575,"Stopped early due to inadequate separation on primary efficacy endpoint in the lead-in HONOR study, TNX-CY-P301",Efficacy
+NCT03062540,Stopped early due to inadequate separation on primary efficacy endpoint at Week 12 according to Interim Analysis conducted on the first 274 (50%) patients.,Efficacy
+NCT05368844,Study funding ended prior to completing the study enrollment.,Funding|Recruitment
+NCT05155280,"The sponsor received the following instruction from the ANSM : The sponsor shall conduct toxicity studies in accordance with the applicable guidelines, in particular  ICH guideline M3 (R2) on non-clinical safety studies for the conduct of human cli",Regulatory
+NCT02733614,funding,Funding
+NCT04817436,Diffiulty in enrolling patients,Recruitment
+NCT04804358,The person in charge of the clinical study had to leave the hospital prematurely.,Investigator
+NCT03254017,logistics reasons,Unclear
+NCT04102475,lack of human and financial resources,Funding|Staffing
+NCT04028635,"The study was terminated with a total of 35 patients finally enrolled, due to the Sars-Cov-2 (COVID-19) global pandemic breakout and the confinement measures considered.",COVID
+NCT01913327,Insufficient Funds and Inadequate Subject Recruitment,Funding|Recruitment
+NCT01512303,Study terminated due to funding issues,Funding
+NCT03813355,lack of inclusion to meet the evaluation criteria,Recruitment
+NCT01329341,Study concluded prematurly,Unclear
+NCT03172533,Difficulties in recruitment,Recruitment
+NCT02567279,"Great difficulties were encountered during recruitment, for fear Denozumab. Only 2 patients have been included since the study start.",Recruitment
+NCT02998502,minimum subject accrual complete,Completed
+NCT04000009,The study was terminated for business reasons and not due to safety concerns.,Sponsor
+NCT01764568,The full sample could not be collected due to loss of funds to complete the imaging component.,Funding|Recruitment
+NCT04396847,Medication removed from the U.S. market by the The Food and Drug Administration,Regulatory
+NCT03764644,Interim results showed high futility to continue,Efficacy
+NCT03152409,Inadequate resources to complete the study,Funding
+NCT02824445,Due to permanant change of stations of investigators.,Investigator
+NCT02726659,Difficulty recruiting participants because principal investigator noticed that the participants in the population were responding well to low doses of mood stabilizers and therefor would not be recruited into the study.,Recruitment
+NCT03765138,Patient recruitment difficulties,Recruitment
+NCT02817412,Principle investigator (Sylvia Herbozo) left the university.,Investigator
+NCT04581603,Difficulty recruiting patients,Recruitment
+NCT02757521,Study sponsor ended trial due to low recruitment,Recruitment
+NCT04203056,Withdraw of financial support by industry collaborator,Funding
+NCT03948217,changes to buildings why study was terminated prematurely,Design
+NCT04712968,Interim analysis of preliminary results indicated a need for protocol re-design.,Efficacy|Design
+NCT02599571,sponsor discontinued funding,Funding
+NCT04722666,Terminated by Novartis,Sponsor
+NCT02949232,Difficulties with recruitment,Recruitment
+NCT05161546,Malfunctions of the Retinaute® but no adverse effects on participants. Study interrupted for BioSerenity to make technical corrections. Long immobilization of the device and conditions for reusing it not adapted to the continuation of the study.,Technical
+NCT04231643,Budgetary limitations prevented us from completing our planned sample size.,Funding|Recruitment
+NCT03768726,Pfizer has decided to perform the pre-specified final analysis at the current enrollment using a re-estimation of the sample size.,Design
+NCT03562520,The study was terminated due to the COVID-19 pandemic as no in-person study visits were permitted.,COVID
+NCT03508427,Suspended since april 2020 as the application is temporarily unavailable,Technical
+NCT01680237,"Retirement of one of the PIs and participation in another multi center study, within which the same patient inclusion criteria were used.",Investigator|Design
+NCT02623504,No apparent therapeutic effects that was superior to placebo,Efficacy
+NCT02402738,We chose to maximize this iterative treatment development study by terminating the pilot RCT in favor of enhancing an initial open trial (increased N 12 to 14),Design
+NCT02389712,Difficulties with recruitment,Recruitment
+NCT02355366,,Not reported
+NCT02351869,This study was terminated due to COVID-19 pandemic-related halting of recruitment in the context of an upcoming replacement of the study MRI scanner.,COVID|Technical
+NCT02075047,"Based on recent input from FDA, the pre-specified final analysis will be performed at the current enrollment using a re-estimation of the sample size.",Design
+NCT01928043,insufficient recruitment,Recruitment
+NCT04058249,Difficulty with recruitment,Recruitment
+NCT01784666,Lack of Enrollment,Recruitment
+NCT01677182,"Business Decision; Terminated due to futility, with no safety concerns (see below)",Sponsor|Efficacy
+NCT01665950,Lack of enrollment,Recruitment
+NCT01526148,Ran out of funding,Funding
+NCT01504659,Administrative issues,Regulatory
+NCT01467713,Business Decision; No Safety Concerns.,Sponsor
+NCT01113541,See termination reason in detailed description.,Unclear
+NCT03605342,Early termination,Unclear
+NCT05313334,Study funding not available,Funding
+NCT05274061,"Nonrandomized, open-label study terminated at the end of the program's funding cycle.",Funding
+NCT05243459,"Due to the war that is taking place in Israel since October 7, 2023 and the high rates of active army reserve service among the population of the study.",Others
+NCT03491007,PI obtained outside employment that was not compatible with this award,Investigator
+NCT02727998,Study ran out of funding,Funding
+NCT02435225,Change in goals of PI,Investigator
+NCT01958593,This pilot study was terminated early by sponsor due to insufficient rate of accrual.,Recruitment
+NCT01725854,Loss of staff for completion,Staffing
+NCT01239173,Study stopped by promoter for lack of inclusion,Recruitment
+NCT01178255,recruitment difficulties,Recruitment
+NCT01135758,End of funding of study,Funding
+NCT04094584,12 month follow up data not collected due to pandemic disruptions,COVID
+NCT01309581,limited enrollment,Recruitment
+NCT03868839,Lack of funding,Funding
+NCT01520350,recruitment issues,Recruitment
+NCT01574118,COVID-19,COVID
+NCT02091856,We have recruited and treated 79 participants,Unclear
+NCT02839798,Lack of funding and staffing,Funding|Staffing
+NCT02446509,,Not reported
+NCT02012452,PI moving outside VA- grant not transferable,Investigator
+NCT03648268,Study ended due to end of project funding,Funding
+NCT04041024,The PI has left the hospital and no one is replacing him,Investigator
+NCT03397446,"Loss of resources due to COVID-19 resulted in insufficient funds to complete the trial as planned. However, sufficient data was collected to fulfill the aims of the trial. Discontinuation is not related to the drug, its use, or adverse events.",COVID|Funding
+NCT03078270,study terminated due to low recruitment,Recruitment
+NCT02347033,Difficulties with recruitment during the internal pilot phase,Recruitment
+NCT03347487,7 patients were included in this study which aimed for 13 participants. Preliminary data were sufficient for developing further study.,Recruitment|Completed
+NCT01830088,Funding period expired before reaching recruitment goal.,Funding|Recruitment
+NCT03213418,"Due to delay in recruitment during COVID and cost considerations, the study will need to end without meeting its recruitment target and meeting compliance requirements.",Recruitment|COVID|Funding
+NCT02707276,Limited resources and funding resulted in a decision to prematurely halt study and redirect remaining funds to partner study Low Field Magnetic Stimulation: Imaging Biomarkers in Geriatric Bipolar Depression (Protocol #2017P002783).,Funding
+NCT04209452,COVID-19,COVID
+NCT02140112,A preliminary analysis of data from this trial failed to demonstrate any signal of activity.,Efficacy
+NCT02111551,difficult to find participants and no funding,Recruitment|Funding
+NCT01996800,Insufficient faculty and staff.,Staffing
+NCT01388179,Sponsor decision to stop the study,Sponsor
+NCT03131635,Terminated (halted prematurely) due to COVID-19.,COVID
+NCT01734941,Well tolerated but failed to demonstrate significant activity. So it did not meet its primary endpoint or key secondary endpoints.,Efficacy
+NCT05643170,Company's business decision.,Sponsor
+NCT05462340,Study recruitment milestones were not met.,Recruitment
+NCT05443724,"The study was terminated due to business reasons, not safety reasons.",Sponsor
+NCT05368558,Strategic considerations,Sponsor
+NCT05359081,Due to company business strategy,Sponsor
+NCT05213143,Company's business decision,Sponsor
+NCT05211947,,Not reported
+NCT05182476,Failed to meet the primary endpoint,Efficacy
+NCT04825860,Due to company business strategy,Sponsor
+NCT04421456,This study was terminated based on a business decision by the Sponsor.,Sponsor
+NCT04109950,"Study terminated early, main goals achieved",Completed
+NCT04033978,Terminée,Unclear
+NCT03929497,Lack of efficacy based on the interim analysis in the 17972A study,Efficacy
+NCT03900754,Inadequate Subject Recruitment,Recruitment
+NCT03896945,"Based on the Interim Analysis outcome and recommendation by the DMC, Otsuka approved termination of the study based on futility.",Efficacy
+NCT03892889,Study has stopped for having met the primary endpoint.,Completed
+NCT03817528,ITI-007 approved by FDA,Design
+NCT03793712,Lack of efficacy based on interim analysis,Efficacy
+NCT03608137,Terminée,Unclear
+NCT03602716,"Study was recruited slowly due to the imapct of some uncontrollable factors, such as COVID19.",Recruitment|COVID
+NCT03593213,FDA Released Allergan from this post marketing requirement,Design
+NCT03437668,Unable to reach enrollment target due to COVID,Recruitment|COVID
+NCT03432000,Investigator departure,Investigator
+NCT03351244,disruption due to COVID-19,COVID
+NCT03318640,low inclusion rates,Recruitment
+NCT03220438,Principal Investigator took another position elsewhere,Investigator
+NCT03209778,The research was stopped because of recruitment difficulties at the end of the study due to a high drop-out rate for one of the two tasks included in the protocol.,Recruitment|Retention
+NCT03121586,,Not reported
+NCT03077347,Per request of the study PI (fyi: NOT due to adverse events).,Unclear
+NCT02968121,Part A of study was completed per protocol. Conduct of Part B of the study (confirmatory phase) was not necessary.,Completed
+NCT02853019,not enough patients avalaible,Recruitment
+NCT02764164,Lack of funding,Funding
+NCT02746965,Problems of the MST device,Technical
+NCT02746510,Investigator departure,Investigator
+NCT02614586,,Not reported
+NCT02512367,lack of inclusion,Recruitment
+NCT02435095,"slow patient recruitment, low patient-commpliance, high dropout rates,",Recruitment|Retention
+NCT02383095,Difficulties of recruitment,Recruitment
+NCT02261519,due to commercial strategy,Sponsor
+NCT02242578,IRB approval expired and study ceased.,Regulatory
+NCT02227563,Lack of participants that fit inclusion criteria,Recruitment
+NCT02144155,Break in funding,Funding
+NCT02088060,"Following the expiry of the original research grant, no follow-up financing could be provided to complete the study.",Funding
+NCT01971073,Difficulty in financing the research,Funding
+NCT01943019,Inability to obtain patients,Recruitment
+NCT01939548,A pre-planned interim analysis indicated the trial was unlikely to meet the pre-specified efficacy criteria. The decision was not based on any safety concerns.,Efficacy
+NCT01900522,Business Decision; No Safety or Efficacy Concerns,Sponsor
+NCT01874756,Funding ended,Funding
+NCT01834638,Study endpoint in preceding base study M10-855 not met.,Efficacy
+NCT01817387,Due to participants not completing the cognitive training requirement.,Retention
+NCT01760993,Study was discontinued due to non-safety related business prioritization decisions. No subjects were randomized.,Sponsor
+NCT01760889,Study was discontinued due to non-safety related business prioritization decisions. No subjects were randomized,Sponsor
+NCT01738698,Study was discontinued due to non-safety related business prioritization decisions. No subjects were randomized.,Sponsor
+NCT01670071,The study was terminated due to insufficient sample size and protocol compliance issue.,Recruitment
+NCT01621737,Break in funding,Funding
+NCT01595503,Insufficient recruitment,Recruitment
+NCT01592201,This study was early terminated due to insufficient enrollment required for hypothesis testing.,Recruitment
+NCT01568229,Toxic Epidermal Necrolysis,Safety
+NCT01568216,Toxic Epidermal Necrolysis,Safety
+NCT01568203,Amgen decision (business),Sponsor
+NCT01509053,,Not reported
+NCT01487083,The decision to stop the trial was based on efficacy results in the overall schizophrenia participant population.,Efficacy
+NCT01465074,Limited staff and operating resources,Staffing|Funding
+NCT01328093,The decision to stop the trial was based on efficacy results in the overall schizophrenia participant population.,Efficacy
+NCT01307800,The decision to stop the trial was based on efficacy results in the overall schizophrenia participant population.,Efficacy
+NCT01129674,The decision to stop the trial was based on efficacy results in the overall schizophrenia participant population.,Efficacy
+NCT01125358,The decision to stop the trial was based on efficacy results in the overall schizophrenia participant population.,Efficacy
+NCT05954052,lack of funding and difficulty with phlebotomy in children with Autism,Funding|Technical
+NCT04277936,Study was redesigned and submitted as a new protocol (NCT04559529).,Design
+NCT05098392,Difficulty in recruiting required participants.,Recruitment
+NCT04722783,"The final study period was 1 year longer than anticipated but only 24 instead of 28 participants could be included. In the context of resource limitations and a sufficient sample size to assess the study aims, we prematurely stopped the pilot trial.",Funding|Recruitment|Completed
+NCT04628715,Recruitment has finished in November 2022,Unclear
+NCT04326231,COVID and the Study was withdrawn (limited recruitment within study timeline),COVID|Recruitment
+NCT03149107,Recruitment not sufficient,Recruitment
+NCT04049578,Recent analysis of Phase II balovaptan data in paediatric ASD did not support the continuation of this study. No new safety concerns were identified.,Efficacy
+NCT02739347,Unable to recruit successfully,Recruitment
+NCT03849456,Study terminated due to enrollment challenges during COVID-19 pandemic.,Recruitment|COVID
+NCT03556826,"Study was hindered by Covid and masking, therefore was unable to be completed as intended.",COVID
+NCT03504917,A futility analysis assessed that the study is highly unlikely to meet the pre-defined primary objective of the study. No new safety concerns were identified.,Efficacy
+NCT03427138,The 2020-2022 Covid-19 pandemic ended this study before completion,COVID
+NCT03300128,Recruitment issues,Recruitment
+NCT03254264,one inclusion and not others,Recruitment
+NCT03195465,PI left institution. Efforts made to contact PI unsuccessful. No study data available.,Investigator
+NCT02901431,The 24-week analysis indicated no clinical or statistical benefit for the primary endpoint for the overall study population. No new safety concerns identified.,Efficacy
+NCT02272387,Low enrollment and limited research staffing,Recruitment|Staffing
+NCT02675933,"Seton IRB administratively closed this study on January 6, 2017",Regulatory
+NCT05486611,Terminated due to difficulty enrolling patients in the proposed time frame,Recruitment
+NCT02487082,too few subjects enrolled,Recruitment
+NCT05329779,low enrollment,Recruitment
+NCT05014919,The study was terminated based on new efficacy data from another study.,Efficacy
+NCT02007447,Most of our patients had no willingness to participate in the survey,Recruitment
+NCT01970345,Decision made to terminate due to difficulty in procurement of adequate supply of treatment drug. Decision made on April 2023 to terminate study.,Technical
+NCT01887132,,Not reported
+NCT04587531,Lack of financing,Funding
+NCT01706523,,Not reported
+NCT04321525,"COVID-19 pandemic disrupted trial recruitment in 2020-2022. Cooperating healthcare centers lacked resources, and funding was exhausted, necessitating trial termination.",COVID|Recruitment|Funding
+NCT04201106,The study stopped because the funding ended.,Funding
+NCT04082858,Inadequate recruitment due to COVID-19,Recruitment|COVID
+NCT03993457,terminated during COVID due to inability to see participants in person.,COVID
+NCT03953521,Interim analysis indicated no statistical difference between treatment arms.,Efficacy
+NCT01064973,all active subjects were rolled into study 209AS209/NCT01706523,Design
+NCT03887390,"First the study failed to recruit the required sample size. Second, we no longer have acess to the clinics, due to the coronavirus outbreak",Recruitment|COVID
+NCT03845504,Staffing not available,Staffing
+NCT03811041,The decision was made not to extend the inclusions due to the low inclusion rate since the beginning of the study. The last inclusion took place on 06/22/2020.,Recruitment
+NCT03557684,COVID-19,COVID
+NCT03388164,The study was terminated early based on the planned interim analysis that did not meet criteria for continuation.,Efficacy
+NCT03004443,The study was suspended in March 2020 due to the COVID-19 pandemic and ultimately was terminated as it is not safe to test a potent anti-inflammatory drug with ongoing surges of COVID-19.,COVID
+NCT03004430,COVID-19 Pandemic,COVID
+NCT02898233,Pilot study was halted due to lack of resources.,Funding
+NCT02857088,unavailable recording device and difficulty of patient inclusions,Technical|Recruitment
+NCT02669043,Funding ended.,Funding
+NCT02532660,Recruitment difficulties due to monocentric study,Recruitment
+NCT02503124,COVID-19 and re-organisation at the hospital,COVID|Design
+NCT02207582,no efficacy,Efficacy
+NCT04948996,"Due to COVID, recruitment in primary care was not possible, alternative proposed hotline recruitment methods yielded population that did not meet inclusion criteria and were too acutely ill to be eligible for study.",COVID|Recruitment
+NCT02123485,recruiting of patients difficult combined by lack of money,Recruitment|Funding
+NCT02115737,Insufficient recruitment,Recruitment
+NCT02072187,Difficulties with subject enrolment.,Recruitment
+NCT02049385,Severe side effects \& lack of target engagement,Safety|Efficacy
+NCT02042573,The study population is no longer accessible to the investigating team.,Recruitment
+NCT01860443,Because there are enough data to present the conclusions,Completed
+NCT01748032,Low Recruitment,Recruitment
+NCT01361555,Failure to meet primary endpoint,Efficacy
+NCT01192685,Neuronavigation system equipment failure caused unreliable data,Technical
+NCT01128452,Evotec has indicated that this study was discontinued due to a clinical hold issued by the FDA,Regulatory
+NCT01121536,"Business decision related to efficacy rather than tolerability limitations, not stopped for any safety reasons.",Sponsor|Efficacy
+NCT01115699,Stopped due to funding constraints and recruitment was slower than was expected,Funding|Recruitment
+NCT01114698,Study was terminated due to sponsor portfolio decision.,Sponsor
+NCT01066897,Lack of funding prevented further recruitment,Funding|Recruitment
+NCT00864630,The study upon which this project depended for subjects and the intervention was terminated prematurely due to lack of funds.,Funding
+NCT03715153,The 6-month efficacy analysis did not show any significant difference between bumetanide versus placebo in the treatment of ASD in the overall studied population. No unexpected safety concerns were identified.,Efficacy
+NCT03715166,The 6-month efficacy analysis did not show any significant difference between bumetanide versus placebo in the treatment of ASD in the overall studied population. No unexpected safety concerns were identified.,Efficacy
+NCT03230864,New data; the study was terminated based on new efficacy data from another study,Efficacy
+NCT06651424,"due to its evolution, evaluation, as well as other reasons shared and reviewed between the parties",Unclear
+NCT05551195,Internal company decision,Sponsor
+NCT04650217,Study terminated by sponsor (NIMH),Sponsor
+NCT03395353,Business decision,Sponsor
+NCT03277586,COVID-19,COVID
+NCT02749006,Unable to enroll the planned number of participants.,Recruitment
+NCT01809340,study team decision because of IP supply issue and necessary amendment to protocol,Technical|Design
+NCT02235064,"Low recruitment, completion of funding cycle",Recruitment|Funding
+NCT02155972,The trial was terminated because of inability to recruit the needed number of participants,Recruitment
+NCT01842542,Slow enrollment,Recruitment
+NCT01807741,funding ended due to recruitment delays,Funding|Recruitment
+NCT01368068,Difficulty in recruiting,Recruitment
+NCT03564041,COVID-19,COVID
+NCT01131559,Sponsor halted study.,Sponsor
+NCT01093963,Enrollment goals not met,Recruitment
+NCT01051440,Slow enrollment,Recruitment
+NCT00488670,Dr. Rabheru left VCH last year and the study was cancelled according to his research coordinator.,Investigator
+NCT05518149,The study was Early Terminated as per Sponsor's decision (communicated to sites on 06Mar2025),Sponsor
+NCT04951609,"Following discussion on pediatric strategy with HAs, it was determined that we have sufficient data to inform next steps for the seltorexant pediatric program.",Completed
+NCT04532749,42847922MDD3002 was stopped based on the interim analysis (IA) results as recommended by the Independent Data Monitoring Committee (IDMC),Efficacy
+NCT04423757,Recruitment challenges,Recruitment
+NCT04015206,We completed One group intervention but the COVID Pandemic forced us to pause the research. We have preliminary data from 18 participants.,COVID
+NCT03872492,The study was stopped prematurely because the total number of analyzable patients for the primary objective to be included was reached.,Completed
+NCT03675776,Business decision to stop the program.,Sponsor
+NCT03668600,Business decision to stop the program,Sponsor
+NCT03614156,Business decision to stop the program.,Sponsor
+NCT03560518,Business decision to stop the program.,Sponsor
+NCT03352453,Study stopped due to business reasons.,Sponsor
+NCT05376358,The study was terminated prior to being able to recruit the full sample due to lack of funding and expiration of time on the award. The sample recruited completed the entire 6 month study.,Funding|Recruitment
+NCT02871297,The study was terminated based on new efficacy data from another study.,Efficacy
+NCT05555615,The study was terminated for business reasons and not due to safety concerns.,Sponsor
+NCT04663321,Voluntarily terminated due to benefit/risk assessment,Safety
+NCT04456868,Inability to include additional patients in the arms with depression,Recruitment
+NCT04383691,Company's business decision,Sponsor
+NCT04249596,Inadequate recruitment,Recruitment
+NCT02675556,Difficulty in recruitment and funding.,Recruitment|Funding
+NCT04368039,Vendor unable to continue to provide oxygen concentrators,Technical
+NCT01913535,slow enrollment,Recruitment
+NCT01687478,Interim assessment: Lack of efficacy,Efficacy
+NCT01401569,Difficulties for recruiting patients,Recruitment
+NCT03360942,,Not reported
+NCT01712646,,Not reported
+NCT02942368,We did not have staff to run this project any longer,Staffing
+NCT03068676,Paused due to technical issues,Technical
+NCT03471754,"Administrative reasons, and did not meet sample size requirements",Regulatory|Recruitment
+NCT02855411,"Terminated prematurely Sept 22, 2016 following an internal portfolio prioritization. It is not due to any safety concern or change in benefit:risk assessment.",Sponsor
+NCT01363310,Termination of sponsorship,Sponsor
+NCT01363349,pre-planned interim analysis of the Phase II/III CLARITY trial of BL-1020 indicate that the trial would not meet the pre-specified primary efficacy endpoint.,Efficacy
+NCT05227209,Company decided not to move forward with further accrual.,Sponsor
+NCT05169710,Company decided not to move forward with further accrual.,Sponsor
+NCT01122927,The trial was terminated early as the objective of the Aripiprazole Pediatric Investigational Plan was met and provided 2 years of safety data.,Completed

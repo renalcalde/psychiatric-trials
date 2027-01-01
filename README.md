@@ -125,3 +125,7 @@ psychiatric-trials/
 |
 └── README.md                            # Project overview
 ```
+
+<br>
+
+*Completed December 2026*

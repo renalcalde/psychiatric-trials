@@ -68,7 +68,9 @@ While single-site trials had a higher recruitment termination rate than multi-si
 ## Recommendations
 - Since single-site trials were associated with higher recruitment-related termination, **consider multiple sites** to ensure enough participants are enrolled
 
-- Further investigation is encouraged to identify other factors that may influence recruitment-related terminations, such as trial phase, funder type and disorder category
+- Recruitment and funding were the most common reasons for termination, so research teams should **consider reviewing enrollment feasibility and budget before launch**
+
+- Further investigation is encouraged to identify other factors that may influence recruitment-related terminations, such as trial phase, along with funder type and disorder category together
 
 ## Limitations
 - These results show an association, not proof that site count causes recruitment-related termination

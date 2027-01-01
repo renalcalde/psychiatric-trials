@@ -17,7 +17,7 @@ Insights and recommendations are provided based on the following questions:
 
 Link to the data source can be found here: [ClinicalTrials.gov](https://clinicaltrials.gov/) and [AACT](https://aact.ctti-clinicaltrials.org/).
 
-The Jupyter notebook that uses Python to inspect, clean, and analyze data can be found [here]().
+The Jupyter notebook that uses Python to inspect, clean, and analyze data can be found [here](wpts-psychiatric-trials.ipynb).
 
 ## Data Overview & Tools
 The data comes from a combination of two sources. The trial records were downloaded from [ClinicalTrials.gov](https://clinicaltrials.gov/) on 12/29/2026. The `why_stopped` column came from [AACT](https://aact.ctti-clinicaltrials.org/) on 12/28/2026 which was then joined on NCT ID.
@@ -31,6 +31,10 @@ While single-site trials had a higher recruitment termination rate than multi-si
 
 - From 4,137 trials, **449 trials were terminated (10.9%)** while the remaining 3,688 were completed (89.1%)
 
+<p align="center">
+<img src="img/share.png" alt="Trial Share by Status">
+</p>
+
 ### Common termination reasons:
 
 *Note: Category definitions can be found in data/filtered/StopCategory-Rules.csv*
@@ -41,6 +45,10 @@ While single-site trials had a higher recruitment termination rate than multi-si
 
 - Recruitment was cited about twice as often as funding (31.8% vs 16.0%)
 
+<p align="center">
+<img src="img/termination.png" alt="Reasons for Trial Termination">
+</p>
+
 ### Recruitment-related termination rate:
 
 ####  Single-site vs Multi-site
@@ -48,6 +56,10 @@ While single-site trials had a higher recruitment termination rate than multi-si
 - **Single-site trials had a higher recruitment-related termination rate** (4.0%, 112 of 2,828) than multi-site trials (2.4%, 31 of 1,309)
   
   - This 1.6 percentage point difference is significant with a p-value(0.009) < 0.05 and a 95% confidence interval in [0.5, 2.7]
+
+<p align="center">
+<img src="img/single-vs-multi.png" alt="Recruitment-related Termination Rate: Single-site vs Multi-site">
+</p>
 
 #### Across disorder categories, funder types, and US vs non-US trials
 
@@ -88,3 +100,28 @@ While single-site trials had a higher recruitment termination rate than multi-si
 - ClinicalTrials.gov does not capture all trials worldwide
 
 ## Repository Structure
+```
+psychiatric-trials/
+│
+├── data/                                # Raw and cleaned CSVs
+│   ├── filtered/ 
+│   │   ├── psychiatric-trials.csv
+│   │   ├── StopCategory-Rules.csv
+│   │   ├── StopCategory.csv
+│   │   └── WhyStopped.csv
+│   └── raw/ 
+│       ├── ctg-studies.csv
+│       └── studies.txt
+│
+├── img/                                 # PNG images
+│   ├── disorder-category.png
+│   ├── funder-type.png
+│   ├── region.png
+│   ├── share.png
+│   ├── termination.png
+│   └── single-vs-multi.png
+|
+├── wpts-psychiatric-trials.ipynb        # Jupyter notebook for analysis
+|
+└── README.md                            # Project overview
+```
